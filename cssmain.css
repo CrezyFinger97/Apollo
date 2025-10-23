@@ -1,0 +1,198 @@
+body {
+    background-color: rgb(163, 254, 224);
+    background-size: 100%,100%;
+    width: 1400px;
+}
+
+
+.gallery {
+    position:relative; left:50;
+}
+
+
+.header {
+    position:relative; left:50;
+}
+
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    font-family: "Lato";
+    font-weight: 400;
+
+
+    border: 1px solid rgba(255, 255, 255, .25);
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.45);
+    box-shadow: 0 0 10px 1px rgba(0, 0, 0, 0.25);
+
+
+    backdrop-filter: blur(15px);
+}
+
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+
+    border: 1px solid rgba(255, 255, 255, .25);
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.45);
+    box-shadow: 0 0 10px 1px rgba(0, 0, 0, 0.25);
+
+
+    backdrop-filter: blur(15px);
+}
+
+
+.card-footer {
+    font-size: 0.65em;
+    color: #446;
+}
+
+
+li {
+  float: left;
+}
+
+
+li a {
+      display: block;
+      color: #0F4857;
+      text-align: center;
+      padding: 14px 16px;
+      text-decoration: none;
+      font-weight: 400;
+
+
+      text-transform: uppercase;
+      font-family: 'Lato';
+      letter-spacing: 0px;
+      transition: 700ms ease;
+      font-variation-settings: "wght" 311;
+      margin-bottom: 0.8rem;
+      outline: none;
+      text-align: center;
+}
+
+
+li a:hover{
+           font-variation-settings: "wght" 582;
+           letter-spacing: 3px;
+}
+
+
+li a:hover:not(.active) {
+                         background-color: rgb(255, 255, 255);
+}
+
+
+.active {
+         background-color: #007D9D;
+         color: rgb(255, 255, 255);
+
+
+}
+
+
+.para1 {
+        font-family: "Lato";
+        font-weight: 400;
+        font-size: 85%;
+        color: gray;
+        text-align: left;
+        width: 950px;
+        padding-left: 5px;
+
+
+}
+
+
+.head1 {
+         font-family: "Lato";
+         font-weight: 400;
+         color:#0F4857;
+         text-align: left;
+         position:relative; left:50;
+
+
+         padding-left: 5px;
+         border: 1px solid rgba(255, 255, 255, .25);
+         border-radius: 15px;
+         background-color: rgba(255, 255, 255, 0.45);
+         box-shadow: 0 0 10px 1px rgba(0, 0, 0, 0.25);
+
+
+         backdrop-filter: blur(15px);
+
+
+}
+
+
+.word {
+    width: 700px;
+}
+
+
+.head2 {
+    font-family: "Lato";
+    font-weight: 600;
+    font-size: 1.375rem;
+    color: #0F4857;
+    text-align: left;
+    position:relative; left:50;
+
+
+}
+
+
+.head3 {
+    font-family: "Lato";
+    font-weight: 400;
+    font-size: 3.25rem;
+    color: #0F4857;
+    text-align: left;
+    position:relative; left:50;
+
+
+}
+
+
+.head4 {
+    font-family: "Lato";
+    font-weight: 400;
+    font-size: .9375rem;
+    color: s#0F4857;
+    text-align: left;
+    position:relative; left:50;
+
+
+}
+
+
+.buttonClass {
+               font-size:15px;
+               font-family:"Lato";
+               width:140px;
+               height:50px;
+               border-width:1px;
+               color:#fff;
+               border-color:red;
+               border-top-left-radius:3px;
+               border-top-right-radius:3px;
+               border-bottom-left-radius:3px;
+               border-bottom-right-radius:3px;
+               box-shadow:inset 0px 0px 0px 0px #cf866c;
+               text-shadow:inset 0px 0px 0px #854629;
+               background:linear-gradient(#d0451b, #d0451b);
+}
+
+
+.buttonClass:hover {
+                    background: linear-gradient(#d0451b, #d0451b);
+}
+
